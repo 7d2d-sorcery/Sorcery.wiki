@@ -6,6 +6,7 @@ Only by mastering Essence can you sense and harvest it in the very earth around 
 Base Essence is unlocked, and all Essence harvesting increased, through _**Essence Mastery**_.
 Higher tiers of Essence unlock through their corresponding Element Mastery (ex. _**Fire Mastery**_).
 
+![](https://i.postimg.cc/cJv5FVxM/7d2d-sorcery-essencemastery.jpg)
 
 # Essence Harvesting
 Essence is best harvested in its natural biome habitat. Although it can be discovered in Trees and Boulders, it is most abundant within Ore.
@@ -29,3 +30,5 @@ Essence is best harvested in its natural biome habitat. Although it can be disco
 
 # Essence Crafting
 You must feed Essence to a Conjure in order to craft anything with it. The one exception to this is crafting a Conjure itself. You craft a Conjure of each corresponding element by viewing the Recipe of any base Essence that you've harvested or obtained through other means.
+
+![](https://i.postimg.cc/rwPfRQ1d/7d2d-sorcery-craftconjurefire.jpg)
