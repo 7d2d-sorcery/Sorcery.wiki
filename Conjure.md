@@ -19,8 +19,8 @@ After placing a Conjure, you can interact with it. The default crafting tab is S
 
 # Armor Crafting
 In order to craft Armor, you must first craft and place a **Loom** "Augment" in the Conjure.
-Select the Augments tab within the Conjure to craft and obtain a **Loom** Augment prior to crafting Armor.
-Transmute/feed enough Essence to the Conjure, then craft the Armor of your choice from the list.
+Select the Augments tab within the Conjure to craft and obtain a **Loom** Augment, prior to crafting Armor.
+Transmute/feed enough Essence to the Conjure, then craft Armor of your choice from the list.
 
 ![](https://i.postimg.cc/CxP1VfjH/7d2d-sorcery-conjureaugmentsfire.png)
 
@@ -28,7 +28,7 @@ Transmute/feed enough Essence to the Conjure, then craft the Armor of your choic
 
 # Rune Crafting
 In order to craft Runes, you must first craft and place a **Hammer** "Augment" in the Conjure.
-Select the Augments tab within the Conjure to craft and obtain a **Hammer** Augment prior to crafting Runes.
-Transmute/feed enough Essence to the Conjure, then craft the Runes of your choice from the list.
+Select the Augments tab within the Conjure to craft and obtain a **Hammer** Augment, prior to crafting Runes.
+Transmute/feed enough Essence to the Conjure, then craft Runes of your choice from the list.
 
 ![](https://i.postimg.cc/XY7JhgyY/7d2d-sorcery-conjureaugmentsice.png)
