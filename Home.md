@@ -1,4 +1,4 @@
-![Sorcery](https://i.postimg.cc/ZqgvGBFB/sorcery.jpg)
+[![Sorcery](https://i.postimg.cc/ZqgvGBFB/sorcery.jpg)](https://7daystodie.com/forums/showthread.php?109145-Sorcery)
 
 # Features
 Play 7 Days to Die as a balanced post apocalyptic zombie vanquishing Sorcerer. Through training and discovery, you'll learn how to deport the undead straight back to hell by casting elemental spells of Fire, Ice and Lightning.
