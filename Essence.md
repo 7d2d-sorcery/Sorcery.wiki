@@ -27,3 +27,5 @@ Essence is best harvested in its natural biome habitat. Although it can be disco
 * **Lead**:  All tiers; higher chance for upper tiers
 
 
+# Essence Crafting
+You must feed Essence to a Conjure in order to craft anything with it. The one exception to this is crafting a Conjure. You craft a Conjure of each corresponding element by viewing the Recipe of any base Essence that you've harvested or obtained through other means.
