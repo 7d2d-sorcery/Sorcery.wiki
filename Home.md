@@ -44,6 +44,11 @@ You install Sorcery just as you would any other pure XML Modlet. However, I cann
 11. **AWAKEN ESSENCE**: You're ready to play as a post-apocalyptic harbinger of the elements... may your training commence!
 
 
+** **Modlet Updates**: When Sorcery is updated, simply repeat these steps and you're ready to go!
+
+** **Game Updates**: Sorcery is maintained to work with the latest game version... no special steps required!
+
+
 
 ## Option #2: Mod Launcher Version (_automatic, sdx mod_)
 Sorcery is fully integrated into the 7D2D Mod Launcher, as an SDX Mod, with automatic Localization handling. If you already have the latest version of the Mod Launcher, simply run it and install Sorcery there. Otherwise, follow these steps to get started:
