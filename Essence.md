@@ -1,7 +1,28 @@
 # Essence
-The resource required to craft _**Spells**_, _**Armor**_, _**Runes**_ and other sorceries. 
+The resource required to craft _**Spells**_, _**Armor**_, _**Runes**_ and other sorceries.
+Only by mastering Essence can you sense and harvest it in the very earth around you.
 Base Essence is unlocked, and all Essence harvesting increased, through _**Essence Mastery**_.
 Higher tiers of Essence unlock through their corresponding Element Mastery (ex. _**Fire Mastery**_).
-Essence can be harvested from corresponding: Trees, Boulders and Ore. 
+
+Essence is best harvested in its natural biome habitat. Although it can be discovered in Trees and Boulders, it is most abundant within Ore.
+
+### Fire Essence
+* **Surface Boulders**: All tiers; lower chance for upper tiers
+* **Burnt Trees**: All tiers; lower chance for upper tiers
+* **Oak Trees**: All tiers; lower chance for upper tiers
+* **Coal Ore**:  All tiers; higher chance for upper tiers
+* **Oil Shale**:  All tiers; higher chance for upper tiers
+
+### Ice Essence
+* **Surface Boulders**: All tiers; lower chance for upper tiers
+* **Winter Pine Trees**: All tiers; lower chance for upper tiers
+* **Potassium Nitrate**:  All tiers; higher chance for upper tiers
+
+### Lightning Essence
+* **Surface Boulders**: All tiers; lower chance for upper tiers
+* **Forest Pine Trees**: All tiers; lower chance for upper tiers
+* **Lead**:  All tiers; higher chance for upper tiers
+
+
 Once obtained, you feed Essence to a Conjure.
 The Elders believe Essence to be life and creation itself.
