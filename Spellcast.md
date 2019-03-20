@@ -9,3 +9,11 @@ A Spellcast is the weapon in which you cast Spells through. You can load Spells,
 Learning Spellcast Mastery unlocks the capability to learn Primary and Secondary Action Abilities of Spellcasts. Discover these transcendent abilities within the Sorcery Skill Tree by viewing the Spellcast perk of each element. Once unlocked via Spellcast Mastery, you can then learn any element's Spellcast abilities that've been unlocked.
 
 ![](https://i.postimg.cc/CKj7DBsX/7d2d-sorcery-spellcastmastery.png)
+
+# Spellcast Power / Action Abilities
+Once unlocked via Spellcast Mastery, you can learn and embrace the transcendent power of a Spellcast.
+* **PRIMARY**: AKA "Spellcasting" refers to holding your Primary Action Button.
+* **SECONDARY**: AKA "Channeling" refers to holding your Secondary Action Button. Base Channel power of a Spellcast is increased damage and spell projectile speed.
+* **PASSIVE**: These effects and abilities are automatically granted while the Spellcast is active/held.
+
+![](https://i.postimg.cc/4djpSXPV/7d2d-sorcery-spellcastice.png)
