@@ -61,8 +61,10 @@ Sorcery is fully integrated into the 7D2D Mod Launcher, as an SDX Mod, with auto
 7. **Pre-Sync Mod**: Finally, select Pre-Sync Mod, then "Yes" you would like to download it.
 8. **AWAKEN ESSENCE**: Select **Play Mod** and you're ready to play as a post-apocalyptic harbinger of the elements... may your training commence!
 
+** **Mod Updates**: When Sorcery is updated, select **Pre-Sync Mod** within the Mod Launcher and you're ready to go! Alternatively (recommended), you can enable automatic-updates: **Refresh Mods Automatically**.
 
 ** **Game Updates**: You must Uninstall and Reinstall Sorcery through the launcher when new game updates are released if you wish to play the newest version of the game. Don't worry, your saves are safe and will be retained. If you experience any errors, repeat **step #1**.
+
 
 ** Visit @sphereii's [7D2D Mod Launcher Thread](https://7daystodie.com/forums/showthread.php?48537-The-7D2D-Mod-Launcher-A-Mod-Launcher-for-7-Days-to-Die) for more info regarding it
 
