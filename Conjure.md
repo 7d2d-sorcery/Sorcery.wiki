@@ -11,7 +11,7 @@ You craft a **Conjure** of each corresponding element by viewing the Recipe of a
 
 
 # Spellcrafting
-After placing a Conjure, you can interact with it. The default crafting tab is Spellcrafting / Sorcery. Transmute/feed enough Essence to the Conjure, then craft the Spell or Spellcast of your choice from the list. Take note that upper tier Spells may require a Conjure Augment from the "Augments" tab of the Conjure.
+After placing a Conjure, you can interact with it. The default crafting tab is Spellcrafting / Sorcery. Transmute/feed enough Essence to the Conjure, then craft the Spell or [Spellcast](https://github.com/7d2d-sorcery/Sorcery/wiki/Spellcast) of your choice from the list. Take note that upper tier Spells may require a Conjure Augment from the "Augments" tab of the Conjure.
 
 ![](https://i.postimg.cc/QCb4yDRC/7d2d-sorcery-conjurespellcrafting.jpg)
 
