@@ -68,3 +68,13 @@ Sorcery is fully integrated into the 7D2D Mod Launcher, as an SDX Mod, with auto
 
 ** Visit @sphereii's [7D2D Mod Launcher Thread](https://7daystodie.com/forums/showthread.php?48537-The-7D2D-Mod-Launcher-A-Mod-Launcher-for-7-Days-to-Die) for more info regarding it
 
+
+
+## Option #2: COPY SAVE GAME TO MOD LAUNCHER INSTALL
+If you'd like to copy your save game or convert completely to the Mod Launcher SDX version of Sorcery to enjoy the automatic updates and Localization handling, follow these quick instructions:
+
+1. **Install Sorcery**: Follow the Mod Launcher Install steps for Sorcery.
+2. **Locate Saves**: (C:\Users\NAME\AppData\Roaming\7DaysToDie\Saves)
+3. **Copy Saves**: Select and copy Navezgane and any other Save Folders.
+4. **Paste Saves**: Into launcher saves folder (C:\7D2D\Saves\Sorcery\Sorcery)
+5. **Play**: That's it, you're converted to the Launcher version of Sorcery!
