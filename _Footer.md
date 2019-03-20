@@ -1,1 +1,1 @@
-![](https://i.postimg.cc/s221WC7s/sorcery-logo-splash.png)
+[![](https://i.postimg.cc/s221WC7s/sorcery-logo-splash.png)](https://7daystodie.com/forums/showthread.php?109145-Sorcery)
