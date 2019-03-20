@@ -1,6 +1,6 @@
 # Essence
 The resource required to craft _**Spells**_, _**Armor**_, _**Runes**_ and other sorceries.
-Only by mastering Essence can you sense and harvest it in the very earth around you. Once obtained, you feed Essence to a Conjure. The Elders believe Essence to be life and creation itself.
+Only by mastering Essence can you sense and harvest it in the very earth around you. Once obtained, you feed Essence to a [Conjure](https://github.com/7d2d-sorcery/Sorcery/wiki/Conjure). The Elders believe Essence to be life and creation itself.
 
 ![](https://i.postimg.cc/y6Gx5Rym/7d2d-sorcery-essencefireicelightning.png)
 
@@ -34,6 +34,6 @@ Essence is best harvested in its natural biome habitat. Although it can be disco
 
 
 # Essence Crafting
-You must feed Essence to a Conjure in order to craft anything with it. The one exception to this is crafting a Conjure itself. You craft a Conjure of each corresponding element by viewing the Recipe of any base Essence that you've harvested or obtained through other means.
+You must feed Essence to a [Conjure](https://github.com/7d2d-sorcery/Sorcery/wiki/Conjure) in order to craft anything with it. The one exception to this is crafting a [Conjure](https://github.com/7d2d-sorcery/Sorcery/wiki/Conjure) itself. You craft a [Conjure](https://github.com/7d2d-sorcery/Sorcery/wiki/Conjure) of each corresponding element by viewing the Recipe of any base Essence that you've harvested or obtained through other means.
 
 ![](https://i.postimg.cc/rwPfRQ1d/7d2d-sorcery-craftconjurefire.jpg)
