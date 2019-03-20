@@ -46,7 +46,7 @@ You install Sorcery just as you would any other pure XML Modlet. However, I cann
 
 ** **Modlet Updates**: When Sorcery is updated, simply repeat these steps and you're ready to go!
 
-** **Game Updates**: Sorcery is maintained to work with the latest game version... no special steps required!
+** **Game Updates**: Sorcery is maintained to work with the latest game version, however, you will need to _**repeat the Localization**_ steps: **#5-10** to ensure you have Sorcery text in the new version of the game. This step may be eliminated if native Localization handling support is added to the game.
 
 
 
