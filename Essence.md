@@ -4,8 +4,10 @@ Only by mastering Essence can you sense and harvest it in the very earth around 
 Base Essence is unlocked, and all Essence harvesting increased, through _**Essence Mastery**_.
 Higher tiers of Essence unlock through their corresponding Element Mastery (ex. _**Fire Mastery**_).
 
-Essence is best harvested in its natural biome habitat. Although it can be discovered in Trees and Boulders, it is most abundant within Ore.
 
+
+# Essence Harvesting
+Essence is best harvested in its natural biome habitat. Although it can be discovered in Trees and Boulders, it is most abundant within Ore.
 ### Fire Essence
 * **Surface Boulders**: All tiers; lower chance for upper tiers
 * **Burnt Trees**: All tiers; lower chance for upper tiers
