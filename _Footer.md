@@ -1,3 +1,3 @@
 **Learn about**: [Crafting](https://github.com/7d2d-sorcery/Sorcery/wiki/Conjure) | [Essence](https://github.com/7d2d-sorcery/Sorcery/wiki/Essence) | [Loot](https://github.com/7d2d-sorcery/Sorcery/wiki/Loot) | [Rune Mods](https://github.com/7d2d-sorcery/Sorcery/wiki/Runes) | [Spellcasting](https://github.com/7d2d-sorcery/Sorcery/wiki/Spellcast) | [Spirit](https://github.com/7d2d-sorcery/Sorcery/wiki/Spirit)
 
-![](https://i.postimg.cc/tJmYXZ6x/7d2d-sorcery-footer.png)
+[![](https://i.postimg.cc/tJmYXZ6x/7d2d-sorcery-footer.png)](https://7daystodie.com/forums/showthread.php?109145-Sorcery)
