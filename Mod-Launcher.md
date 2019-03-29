@@ -22,3 +22,6 @@ You can find the official versions of .NET at Microsoft:
 3. OPEN: DF Localization.txt: (**C:\7D2D\Alpha17\Darkness_Falls\Darkness_Falls\Data\Config\Localization.txt**)
 4. PASTE: Copied Sorcery Localization at the very end / new line: **CTRL+V** / **Paste**.
 5. SAVE: **CTRL+S** ...you're all set!
+
+# Other Mod + Sorcery
+So long as they're compatible, you may follow the same steps for DF + Sorcery to use Sorcery with other Mod Launcher mods. Some mods have a patch to handle the Localization steps automatically, eliminating the need to continually copy over Localization with every update.
