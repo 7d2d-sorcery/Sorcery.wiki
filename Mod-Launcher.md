@@ -13,8 +13,7 @@ You can find the official versions of .NET at Microsoft:
 2. Click ***Manage Modlets***
 3. Search for ***Sorcery***
 4. Download ***Sorcery***
-5. Follow Localization steps below, if necessary:
-** If Localization does not carry over (*in-game text*), then Copy Sorcery Localization into Darkness Falls Localization after installing:
+5. Follow [Localization Steps](https://github.com/7d2d-sorcery/Sorcery/wiki/Mod-Launcher#localization) (if needed / no in-game text)
 
 ## Localization
 1. OPEN **Localization.txt** found in this directory after installing Sorcery Modlet with DF: (**C:\7D2D\Alpha17\Darkness_Falls\Darkness_Falls\Mods\Sorcery\Localization.txt**)
