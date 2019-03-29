@@ -32,6 +32,8 @@ Essence is best harvested in its natural biome habitat. Although it can be disco
 * **Forest Pine Trees**: All tiers; lower chance for upper tiers
 * **Lead**:  All tiers; higher chance for upper tiers
 
+# Essence Farming
+* **Planted Trees**: Trees must be **fully grown**/mature to harvest Essence and will naturally _**yield less**_ Essence than Wild Trees.
 
 # Essence Crafting
 You must feed Essence to a [Conjure](https://github.com/7d2d-sorcery/Sorcery/wiki/Conjure) in order to craft anything with it. The one exception to this is crafting a [Conjure](https://github.com/7d2d-sorcery/Sorcery/wiki/Conjure) itself. You craft a [Conjure](https://github.com/7d2d-sorcery/Sorcery/wiki/Conjure) of each corresponding element by viewing the Recipe of any base Essence that you've harvested or obtained through other means.
