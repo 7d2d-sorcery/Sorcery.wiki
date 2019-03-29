@@ -23,8 +23,8 @@ You can find the official versions of .NET at Microsoft:
 4. PASTE: Copied Sorcery Localization at the very end / new line: **CTRL+V** / **Paste**.
 5. SAVE: **CTRL+S** ...you're all set!
 
-## Sorcery Updates
-If the automatic Localization handling patch is not installed with the Mod you're trying to use Sorcery with, you'll be required to follow the [Localization Steps](https://github.com/7d2d-sorcery/Sorcery/wiki/Mod-Launcher/_edit#localization) every time Sorcery is updated. 
+## Modlet Updates
+If the automatic Localization handling patch is not installed with the Mod you're trying to use Sorcery with, or another Modlet, you'll be required to follow the [Localization Steps](https://github.com/7d2d-sorcery/Sorcery/wiki/Mod-Launcher/_edit#localization) every time Sorcery is updated. 
 
 # Other Mod + Sorcery
 So long as they're compatible, you may follow the same steps for [Darkness Falls + Sorcery](https://github.com/7d2d-sorcery/Sorcery/wiki/Mod-Launcher/_edit#darkness-falls--sorcery) to use Sorcery with other Mod Launcher mods. Some mods have a patch to handle the Localization steps automatically, eliminating the need to continually copy over Localization with every update.
