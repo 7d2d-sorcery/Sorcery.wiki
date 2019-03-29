@@ -33,7 +33,7 @@ Essence is best harvested in its natural biome habitat. Although it can be disco
 * **Lead**:  All tiers; higher chance for upper tiers
 
 # Essence Farming
-* **Planted Trees**: Trees must be **fully grown**/mature to harvest Essence and will naturally _**yield less**_ Essence than Wild Trees.
+* **Planted Trees**: Trees must be **fully grown**/mature to harvest [Essence](https://github.com/7d2d-sorcery/Sorcery/wiki/Essence#essence-resource) and will naturally _**yield less**_ Essence than Wild Trees.
 
 ![](https://i.postimg.cc/y6Gx5Rym/7d2d-sorcery-essencefireicelightning.png)
 
