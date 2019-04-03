@@ -8,7 +8,7 @@ A Spellcast is the weapon in which you cast [Spells](https://github.com/7d2d-sor
 # Spellcast Mastery
 Learning Spellcast Mastery unlocks the capability to learn **Primary** and **Secondary** Action Abilities of Spellcasts. Discover these transcendent abilities within the Sorcery Skill Tree by viewing the Spellcast perk of each element. Once unlocked via **Spellcast Mastery**, you can then learn any element's Spellcast abilities that've been unlocked.
 
-![](https://i.postimg.cc/CKj7DBsX/7d2d-sorcery-spellcastmastery.png)
+![Spellcast Mastery](https://i.postimg.cc/5yh2ftL8/sorcery-spellcastmastery.png)
 
 # Spellcast Power / Action Abilities
 Once unlocked via Spellcast Mastery, you can learn and embrace the transcendent power of a Spellcast.
