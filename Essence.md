@@ -8,7 +8,7 @@ Only by mastering Essence can you sense and harvest it in the very earth around 
 Base Essence is unlocked, and all Essence harvesting increased, through _**Essence Mastery**_.
 Higher tiers of Essence unlock through their corresponding Element Mastery (ex. _**Fire Mastery**_).
 
-![](https://i.postimg.cc/cJv5FVxM/7d2d-sorcery-essencemastery.jpg)
+![](https://i.postimg.cc/J43sRbYn/sorcery-essence-mastery.png)
 
 # Essence Harvesting
 Essence is best harvested in its natural biome habitat. Although it can be discovered in Trees and Boulders, it is most abundant within Ore.
