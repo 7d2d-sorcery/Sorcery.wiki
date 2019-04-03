@@ -1,5 +1,5 @@
 # Essence Resource
-The resource required to craft _**Spells**_, _**Armor**_, _**Runes**_ and other sorceries.
+The resource required to craft [Spells](https://github.com/7d2d-sorcery/Sorcery/wiki/Spells), [Runes](https://github.com/7d2d-sorcery/Sorcery/wiki/Runes), Armor and other sorceries.
 Only by mastering Essence can you sense and harvest it in the very earth around you. Once obtained, you feed Essence to a [Conjure](https://github.com/7d2d-sorcery/Sorcery/wiki/Conjure). The Elders believe Essence to be life and creation itself.
 
 ![](https://i.postimg.cc/y6Gx5Rym/7d2d-sorcery-essencefireicelightning.png)
