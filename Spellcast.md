@@ -16,4 +16,4 @@ Once unlocked via Spellcast Mastery, you can learn and embrace the transcendent 
 * **SECONDARY**: AKA "Channeling" refers to holding your Secondary Action Button. Base Channel power of a Spellcast is increased damage and spell projectile speed.
 * **PASSIVE**: These effects and abilities are automatically granted while the Spellcast is active/held.
 
-![](https://i.postimg.cc/4djpSXPV/7d2d-sorcery-spellcastice.png)
+![](https://i.postimg.cc/FRq9xKPw/sorcery-spellcast-ice.png)
