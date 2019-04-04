@@ -8,7 +8,7 @@ Only after learning a Spell can you craft it using the corresponding **[Essence]
 
 
 # Stacks / Orbs
-Consecutive direct hits with ***Tier 1 Base Spells***, such as: Fire Spell, apply what's referred to as a ***Stack***. These Stacks multiply ***all*** spell damage, for ***all*** Spells, for ***each*** Stack.
+Consecutive direct hits with ***Tier 1 Base Spells***, such as: Fire Spell, apply what's referred to as a ***Stack***. These Stacks multiply ***all*** spell damage and effects, for ***all*** Spells, for ***each*** Stack.
 
 Stacks are *visually represented*, up to *four*, by ***Elemental Orbs*** found at your foes feet. Stacks have no limit, though they are currently only visible up to four per enemy.
 
