@@ -1,2 +1,2 @@
 # Sorcery Mounts
-More information coming soon.
+More info coming soon.
