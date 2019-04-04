@@ -9,7 +9,7 @@ Only after learning a Spell can you craft it using the corresponding **[Essence]
 
 # Spell Stacks / Orbs
 ## Applying Stacks
-Consecutive direct hits with ***Tier 1 Base Spells***, such as: Fire Spell, apply what's referred to as an elemental ***Stack***. These Stacks multiply ***all*** spell damage and effects, for ***all*** Spells of the same element, for ***each*** Stack.
+Consecutive direct hits with ***Tier 1 Base Spells***, such as: Fire Spell, apply what's referred to as an elemental ***Stack***. These Stacks multiply ***all*** spell damage and effects of the same element, for ***all*** Spells, for ***each*** Stack.
 Certain perks, items and effects (*as specified*)  are also capable of applying Stacks.
 
 ## Stack Orbs
