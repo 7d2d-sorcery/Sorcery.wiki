@@ -17,3 +17,6 @@ Once unlocked via Spellcast Mastery, you can learn and embrace the transcendent 
 * **PASSIVE**: These effects and abilities are automatically granted while the Spellcast is active/held.
 
 ![](https://i.postimg.cc/FRq9xKPw/sorcery-spellcast-ice.png)
+
+# Using Multiple Spellcasts
+It's highly recommended to use a ***Spellcast*** for ***each spell*** that you wish to cast on the go VS trying to switch [Spells](https://github.com/7d2d-sorcery/Sorcery/wiki/Spells) mid battle. This is a much more intuitive method of Spellcasting that allows you to take advantage of [Spell](https://github.com/7d2d-sorcery/Sorcery/wiki/Spells) Synergies and enables quick applying of [Stacks](https://github.com/7d2d-sorcery/Sorcery/wiki/Spells#spell-stacks--orbs).
