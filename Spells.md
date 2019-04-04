@@ -20,7 +20,7 @@ Stacks have no limit, though the visual Orb representation of them will stop at 
 Stacks can be applied... infinitely, though they will expire after some time of no activity. Expiration of stacks does not occur if you have special perks or items that alter this mechanic.
 
 ## Stack Refresh / Consumption
-All stacks on a foe are refreshed by consecutive hits of the same element that apply stacks.
+All stacks on a foe are refreshed by consecutive hits of the same element that applies stacks.
 Certain effects require and rely on stacks to trigger, typically consuming stacks in the process.
 
 ## Stack Strategy
