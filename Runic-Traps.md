@@ -1,2 +1,2 @@
-# Sorcery Traps
+# Runic Traps
 More info coming soon.
