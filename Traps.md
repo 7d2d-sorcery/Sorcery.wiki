@@ -9,6 +9,7 @@ Powered by [Essence](https://github.com/7d2d-sorcery/Sorcery/wiki/Essence) and i
 * Allies gain damage resistance
 * Ritual Effects cease when the Sorcerer stops the Ritual (steps out of the Circle)
 
+![](https://i.postimg.cc/1XNf3Rr7/7d2d-sorcery-conjures.png)
 
 # Runic Traps
 Crafted with [Essence](https://github.com/7d2d-sorcery/Sorcery/wiki/Essence) and imbued with the Elements, Runic Traps are placed on the ground in the form of a Runic Circle. Foes passing over and standing within the Runic Circle are then affected by the Trap. These Runic Traps vary in power and effect based on many factors, including: The evolutionary stage (Rarity) of [Essence](https://github.com/7d2d-sorcery/Sorcery/wiki/Essence) used and the power of The Sorcerer crafting the Trap.
