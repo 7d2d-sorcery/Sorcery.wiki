@@ -41,7 +41,8 @@ You install Sorcery just as you would any other pure XML Modlet. However, I cann
 8. **DELETE OLD SORCERY LOCALIZATION TEXT** (if updating from older version): Found at the very bottom of the Localization file, you'll delete the OLD Sorcery Localization Text that you previously pasted in the last update. You can easily detect the start of the text as it is separated by many blank lines and starts with the following text: "SORCERY_START,,LOCALIZATION,,START,,,,,".
 9. **Paste Localization**: Scroll to the very bottom/end of the main game Localization.txt you just opened. Ensure there is no more text, just blank space. Now create one new blank line by pressing Enter. Then Paste the Sorcery Localization you Copied earlier: **CTRL+V** (or right-click blank space at the very bottom/end, then: Paste)
 10. **Verify & Save**: If everything looks good, Save the Localization.txt file: **CTRL+S**
-11. **AWAKEN ESSENCE**: You're ready to play as a post-apocalyptic harbinger of the elements... may your training commence!
+11. **Repeat Localization Steps**: Follow steps #5-10 for ***Localization - Quest*** files.
+12. **AWAKEN ESSENCE**: You're ready to play as a post-apocalyptic harbinger of the elements... may your training commence!
 
 
 ** **Modlet Updates**: When Sorcery is updated, simply repeat these steps and you're ready to go!
